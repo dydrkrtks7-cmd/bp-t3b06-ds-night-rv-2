@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hwagok-coin-karaoke-note.karaoke-gyodae-hub.xyz/sitemap.xml
